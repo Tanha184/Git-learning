@@ -1,0 +1,7 @@
+.button{
+    padding: 10px 20px ;
+    color: bisque;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    transition: all 0.5s ease-in-out;
+}
